@@ -15,10 +15,10 @@ app.use(express.json());
 
 // Database configuration
 const dbConfig = {
-  host: process.env.DB_HOST || 'localhost',
-  user: process.env.DB_USER || 'root',
-  password: process.env.DB_PASSWORD || 'admin123',
-  database: process.env.DB_NAME || 'collegify',
+  host: process.env.DB_HOST || 'your_database_host_here',
+  user: process.env.DB_USER || 'your_database_user_here',
+  password: process.env.DB_PASSWORD || 'your_database_password_here',
+  database: process.env.DB_NAME || 'your_database_name_here',
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0
