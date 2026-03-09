@@ -243,4 +243,4 @@ For support and queries:
 
 ---
 
-**Designed and Developed with Excellence by Aman & Team**
+**Built by Shubham Yadav (inspired by online resources)**
